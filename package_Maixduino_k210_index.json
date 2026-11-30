@@ -11,7 +11,7 @@
             "platforms": [
                 {
                     "category": "K210",
-                    "name": "Maixduino(k210)",
+                    "name": "Maixduino new domain (k210)",
                     "version": "0.3.11",
                     "architecture": "k210",
                     "url": "https://dl.sipeed.com/MAIX/Maixduino/core/Maixduino_core_v0.3.11.zip",
